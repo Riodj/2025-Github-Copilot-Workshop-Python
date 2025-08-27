@@ -1,0 +1,104 @@
+
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.pomodoro-bg {
+    min-height: 100vh;
+    width: 100vw;
+    background: linear-gradient(180deg, #8e7be5 0%, #6c63ff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pomodoro-container {
+    background: transparent;
+    border-radius: 24px;
+    padding: 32px 24px 24px 24px;
+    max-width: 350px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+}
+
+.pomodoro-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+.pomodoro-tomato {
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+}
+.pomodoro-title {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.pomodoro-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 24px;
+    color: #e0e0e0;
+}
+.pomodoro-timer {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 24px 0 32px 0;
+    letter-spacing: 2px;
+}
+.pomodoro-controls {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+.pomodoro-controls button {
+    background: rgba(255,255,255,0.08);
+    border: 2px solid #fff;
+    color: #fff;
+    border-radius: 24px;
+    padding: 12px 36px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.pomodoro-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.pomodoro-controls button:not(:disabled):hover {
+    background: #fff;
+    color: #6c63ff;
+}
+.pomodoro-stats {
+    background: rgba(255,255,255,0.15);
+    border-radius: 16px;
+    padding: 18px 0 12px 0;
+    margin-top: 12px;
+    font-size: 1.1rem;
+    color: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+.pomodoro-stats div {
+    margin: 2px 0;
+}
+
+@media (max-width: 500px) {
+    .pomodoro-container {
+        max-width: 98vw;
+        padding: 8vw 2vw 8vw 2vw;
+    }
+    .pomodoro-timer {
+        font-size: 2.5rem;
+    }
+    .pomodoro-title {
+        font-size: 1.3rem;
+    }
+}

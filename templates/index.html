@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ポモドーロタイマー</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+        <div class="pomodoro-bg">
+            <div class="pomodoro-container">
+                        <div class="pomodoro-header">
+                            <span class="pomodoro-tomato" style="font-size:2rem;">🍅</span>
+                            <span class="pomodoro-title">ポモドーロタイマー</span>
+                        </div>
+                <div class="pomodoro-subtitle">準備完了</div>
+                <div class="pomodoro-timer" id="time">25:00</div>
+                <div class="pomodoro-controls">
+                    <button id="start-btn">開始</button>
+                    <button id="reset-btn">リセット</button>
+                </div>
+                <div class="pomodoro-stats">
+                    <div>今日のセッション</div>
+                    <div id="completed-sessions">0</div>
+                    <div>累計集中時間</div>
+                    <div id="total-minutes">0分</div>
+                </div>
+            </div>
+        </div>
+    <script src="{{ url_for('static', filename='js/progress-circle.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/timer.js') }}"></script>
+</body>
+</html>
